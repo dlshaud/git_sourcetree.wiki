@@ -28,8 +28,8 @@ GitHub를 이용한 협업 연습 저장소의 위키!
 
 #문서링크
 
-[Test1] (https://github.com/id/git_sourcetree(저장소명)/wiki/Test1)
+[Test1] (https://github.com/turnoutwell/git_test/wiki/Test 1)
 
-[테스트링크] (https://github.com/id/git_test(저장소명))
+[테스트링크] (https://github.com/turnoutwell/git_test)
 
-[미생성된문서] (https://github.com/id/git_sourcetree/wiki/미생성된문서)
+[미생성된문서] (https://github.com/turnoutwell/git_sourcetree/wiki/미생성된문서)
